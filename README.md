@@ -37,5 +37,5 @@ Sistemas e Infraestructura:
 
 📫 Conectemos
 
-• 🐦 X (Twitter): @Mrcarlosj7 (ajusta tu usuario si es distinto)
+• 🐦 X (Twitter): @Mrcarlosj7
 • 💼 LinkedIn: Carlos Muñoz 
